@@ -15,9 +15,9 @@ Welcome to the automotive wiki!
         <td>- 'Subscribe' is not common style. <br>No good reputation for developers. </td>
     </tr>
     <tr>
-        <td>onchange(), ondata() style<br>(Suggested from Generic Sensor API)</td>
+        <td>onchange, ondata style<br>(Suggested from Generic Sensor API)</td>
         <td>- Common style. Developers are familiar to this. </td>
-        <td>- No way to unsubscribe? <br>- Only one callback function can be added? </td>
+        <td>- No way to unsubscribe? <br>(or just set onchange = null and then garbagecollected?)<br>- Only one callback function can be added? </td>
     </tr>
 </table>
 
@@ -55,7 +55,7 @@ Welcome to the automotive wiki!
         <td>- Memory consumption? </td>
     </tr>
     <tr>
-        <td>  </td>
+        <td>   </td>
         <td>-  </td>
         <td>-  </td>
     </tr>
