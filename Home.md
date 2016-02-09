@@ -30,19 +30,19 @@ Welcome to the automotive wiki!
         <td>Cons</td>
     </tr>
     <tr>
-        <td>Current style</td>
+        <td>Current style <br>(e.g. Fuel.subscribe())</td>
         <td>- Possible to get group of values by one get()/subscribe(). <br>- Easy to use when only coarse values are needed. </td>
         <td>- Not possible to get()/subscibe() by only one attribute. <br>- Not possible to set different interval/threshold to attributes  </td>
     </tr>
     <tr>
-        <td> Separated style.  </td>
+        <td> Separated style. <br>(e.g. something like Fuel.level.subscirbe()) </td>
         <td>- Possible to get()/subscribe() by only one attribute. <br>- Possible to set different interval/threshold  to each attribute </td>
         <td>- Need to set get()/subscribe() for each attributes one by one.</td>
     </tr>
 </table>
 
 
-3. Other topics
+3. Constructor or not
 <table>
     <tr>
         <td>Choices</td>
@@ -50,15 +50,37 @@ Welcome to the automotive wiki!
         <td>Cons</td>
     </tr>
     <tr>
+        <td> Current style <br> (e.g. navigator.vehicle.door.subscribe()) </td>
+        <td>- Simple and at least usable. </td>
+        <td>- Not modern. Not flexible. <br>- Global name space pollution? </td>
+    </tr>
+    <tr>
         <td> Using Constructor <br> (e.g. var door = new Vehicle.Door() )</td>
         <td>- Modern style.<br>- Flexible to use.</td>
         <td>- Memory consumption? </td>
     </tr>
+</table>
+
+
+3. Other topics 
+<table>
     <tr>
-        <td>   </td>
+        <td>Choices</td>
+        <td>Pros</td>
+        <td>Cons</td>
+    </tr>
+    <tr>
+        <td>  </td>
         <td>-  </td>
         <td>-  </td>
     </tr>
+    <tr>
+        <td>  </td>
+        <td>-  </td>
+        <td>-  </td>
+    </tr>
+
 </table>
+
 
 
