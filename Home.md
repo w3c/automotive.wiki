@@ -17,7 +17,7 @@ Welcome to the automotive wiki!
     <tr>
         <td><a href=https://dom.spec.whatwg.org/#introduction-to-dom-events>Event-based</a><br>(Suggested from Generic Sensor API, DOM events, etc.)</td>
         <td>- Common style. Developers are familiar to this. </td>
-        <td>- Unsubscribe using either <a href=https://dom.spec.whatwg.org/#dom-eventtarget-removeeventlistener><code>EventTarget.removeEventListeners()</code></a>) or setting eventhandler (e.g. <code>onchange</code> to <code>null</code>)<br>- Multiple callback supported using <a href=https://dom.spec.whatwg.org/#dom-eventtarget-addeventlistener><code>EventTarget.addEventListeners()</code></a></td>
+        <td>- Unsubscribe using either <a href=https://dom.spec.whatwg.org/#dom-eventtarget-removeeventlistener><code>EventTarget.removeEventListeners()</code></a> or setting eventhandler (e.g. <code>onchange</code> to <code>null</code>)<br>- Multiple callback supported using <a href=https://dom.spec.whatwg.org/#dom-eventtarget-addeventlistener><code>EventTarget.addEventListeners()</code></a></td>
     </tr>
 </table>
 
