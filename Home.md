@@ -11,13 +11,13 @@ Welcome to the automotive wiki!
     </tr>
     <tr>
         <td>subscribe() style<br>(Current style)</td>
-        <td>- Posible to disable by 'unsubscribe'. <br>- Can save CPU, memory consumption?</td>
+        <td>- Possible to disable by 'unsubscribe'. <br>- Can save CPU, memory consumption?</td>
         <td>- 'Subscribe' is not common style. <br>No good reputation for developers. </td>
     </tr>
     <tr>
-        <td>onchange, ondata style<br>(Suggested from Generic Sensor API)</td>
+        <td><a href=https://dom.spec.whatwg.org/#introduction-to-dom-events>Event-based</a><br>(Suggested from Generic Sensor API, DOM events, etc.)</td>
         <td>- Common style. Developers are familiar to this. </td>
-        <td>- No way to unsubscribe? <br>(or just set onchange = null and then garbagecollected?)<br>- Only one callback function can be added? </td>
+        <td>- Unsubscribe using either <a href=https://dom.spec.whatwg.org/#dom-eventtarget-removeeventlistener><code>EventTarget.removeEventListeners()</code></a>) or setting eventhandler (e.g. <code>onchange</code> to <code>null</code>)<br>- Multiple callback supported using <a href=https://dom.spec.whatwg.org/#dom-eventtarget-addeventlistener><code>EventTarget.addEventListeners()</code></a></td>
     </tr>
 </table>
 
