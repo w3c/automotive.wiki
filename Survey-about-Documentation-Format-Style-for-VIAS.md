@@ -1,6 +1,6 @@
 # Documentation Format/Style
 
-> This survey was originally posted on github issue #85.<br>
+> This survey was originally posted by @pkinney on github issue #85.<br>
 > Since I think this is worthful information, at closin #85, I copy the survey to this Wiki.<br>
 > @aShinjiroUrata
 
