@@ -1,0 +1,54 @@
+This is a list of use cases which will be used to find requirements for a protocol for in car communication as well as requirements to describe services which will be offered via that protocol.
+
+
+Hyyat Kakiuchi
+
+{|
+|No.
+|Usecase
+|Details
+|-
+|1
+|Usage Base Insureance
+|1.As current premiums are calculated in real time, a screen showing how the value of current premium price rises each time you drive dangerously.Fines may also be automatically paid.
+2.Do not use OBD II because of the risk of attack. But, Where RSI Server get from?
+3.It may be that someone who is not the owner of the car is driving. It may be a lie that someone in the front passenger's seat was driving.
+ 4.VIAS/RSI server might be in the Cloud. Please Refer : ISO20077Extended Vehicle Methodology,ISO20078 Extended Vehicle Web Service ISO20080 Remote Diagnosis.  Inappropriate information may be set. VIAS/RSI Cloud Server is safe way.
+|-
+|2
+|Reservation of auto-repair garage
+|1.The on-board diagnostic system finds a breakdown and informs the user. Based on the information of the user's online calendar, the date of reservation for repair is displayed on App. The information is sent to the server together with the reservation, and a reservation fee is also paid.
+|-
+|3
+|Dozing driving
+|1.The glasses called JINS MEME will detect drowsiness. JINS MEME is connected to the car with bluetooth. The navigation application which received the drowsiness information sets the nearby parking lot as the destination, lowers the setting temperature of the air conditioner, and plays intense music.
+|-
+|4
+|Shopping without getting off the car
+|1.A family call came and I was asked to buy a dozen of diapers. The application recognizes the voice and the candidate store name and the price of the diaper are displayed in the car navigation. When you select a destination, the car navigation system starts to guide you to the shop, and at the same time, the diaper is ordered. When you arrive at the shop, the trunk opens automatically. The clerk places the diaper in the trunk.
+|-
+|5
+|Pocket money income by collecting parking information
+|1.You are trying to park in a mechanical parking lot. You arrived at the parking lot but could not park for the following reasons. 1. It was closed 2. Height restriction 3. The price is outrageous.
+You can receive information provision fee by communicating parking information to other cars. Therefore, the information providing application acquires information that "I give up parking" and "a picture of a sign of the use condition of the parking lot". The acquired information is displayed on the screen, and when the user selects permission to offer information, information is sent to the server.
+|-
+|6
+|Purchase of electricity
+|1.The battery of the electric car is almost empty. I decided to borrow power to a man living in the house next to the road. The man wants me to pay the electricity bill. However, I do not know the electricity usage per outlet. The car knows the amount of electricity charged. When you push the payment button of car application, money will be paid to the man.
+|-
+|7
+|Automatic map generation
+|1.Get huge data of LIDAR (Light Detection and Ranging) and GPS information. Generate a map with advanced calculation processing, and send the map data to the server. 2. Since complicated processing is necessary, we might be use  a web assemblies rather than JS.
+|-
+|8
+|nonsmoking car
+|1.Rent-a-car shop owner bought remodeled parts at the aftermarket and attached new features to the car. Modified parts are sensors to detect the smell of cigarettes. You can tell whether you smoked a cigarette with a nonsmoking car. Manufacturer's original data items are used for manufacturer-specific applications. 2.The user agrees on the navigation screen that the user does not smoke. The user smokes a cigarette. The camera works and takes evidence photos. The user automatically pays fine and security deposit.
+|-
+|9
+|Purchasing music at Uber.
+|1.You like rock music. When you ride Uber, rock songs that have never heard have come up. You like the song and will buy it on the spot. When you arrive in your room, you listen to that song on home audio.
+|-
+|10
+|  Over-The-Air Firmware Update (FOTA) for Automotive ECUs
+|1.Some firmware updates take time. Some firmware can not be updated while driving. Other firmware can update even while driving. Using geolocation and schedule data, FOTA is executed at an appropriate timing and place.
+|}

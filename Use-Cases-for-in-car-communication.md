@@ -1,1 +1,0 @@
-This is a list of use cases which will be used to find requirements for a protocol for in car communication as well as requirements to describe services which will be offered via that protocol.
