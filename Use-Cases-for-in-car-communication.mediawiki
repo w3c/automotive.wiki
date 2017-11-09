@@ -79,10 +79,14 @@ https://rp.kddi-research.jp/hackathon/2017/result
 |Accessibility "Are you performing gentle driving?"
 |Please imagine a well-equipped vehicle to ride wheelchair.
 This is a service to monitor whether it is a gentle driving to prevent danger such as injury or falling in the car. Due to the vibration of driving, the tea cup placed in the remote control center are vibrated. Evaluate whether it is gentle driving, depending on how much tea you spilled. The value of vibration uses acceleration, handle operation, accelerator brake operation. Information such as knowledge of where everyone spills water is stored in the data center.
+https://rp.kddi-research.jp/hackathon/2017/result
 |-
 |17
-|Title
-|
+|Incident prevention
+|A service aimed at preventing accidents of elderly people whose cognitive ability has declined. In the scene that should be recognized as being on the verge of accident, if the person himself / herself does not notice, it needs to be clearly noticed clearly.
+
+The baby displayed on the screen is scared/cried by the difference between the "degree of  feeling of danger by the driver" and the "ideal attention degree".  "ideal attention degree" is analyzed by the relationship between driving data (speed, acceleration, handle angle etc) and heart rate by machine learning.
+https://rp.kddi-research.jp/hackathon/2017/result
 |-
 |18
 |Title
