@@ -78,7 +78,7 @@ https://rp.kddi-research.jp/hackathon/2017/result
 |16
 |Accessibility "Are you performing gentle driving?"
 |Please imagine a well-equipped vehicle to ride wheelchair.
-This is a service to monitor whether it is a gentle driving to prevent danger such as injury or falling in the car. Due to the vibration of driving, the tea cup placed in the remote control center are vibrated. Evaluate whether it is gentle driving, depending on how much tea you spilled. The value of vibration uses acceleration, handle operation, accelerator brake operation. Information such as knowledge of where everyone spills water is stored in the data center.
+This is a service to monitor whether it is a gentle driving to prevent danger such as injury or falling in the car. Due to the vibration of driving, the tea cup placed in the remote control center are vibrated. Evaluate whether it is gentle driving, depending on how much tea you spilled. The value of vibration uses acceleration, handle operation, accelerator brake operation. Information such as knowledge of where everyone spills water  location is stored in the data center.
 https://rp.kddi-research.jp/hackathon/2017/result
 |-
 |17
