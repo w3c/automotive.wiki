@@ -16,7 +16,7 @@ Hyyat
 |2
 |Reservation of auto-repair garage
 |1.The on-board diagnostic system finds a breakdown and informs the user. Based on the information of the user's online calendar, the date of reservation for repair is displayed on App. The information is sent to the server together with the reservation, and a reservation fee is also paid.
-2. VIAS/RSI server might be in the Cloud because of ISO20080 Remote Diagnosis. Please Refer : ISO20077Extended Vehicle Methodology,ISO20078 Extended Vehicle Web Service ISO20080 Remote Diagnosis.  Inappropriate information may be set. VIAS/RSI Cloud Server is safe. http://taysad.org.tr/uploads/dosyalar/18-12-2014-01-26-5-Extended-Vehicle---a-proposal-for-sharing-diagnostics-data-in-the-future-Scheiblich-ve-Raith-Daimler-27-11-2014.pdf
+2. VIAS/RSI server might be in the Cloud because of ISO20080 Remote Diagnosis. Please Refer : ISO20077Extended Vehicle Methodology,ISO20078 Extended Vehicle Web Service ISO20080 Remote Diagnosis.  http://taysad.org.tr/uploads/dosyalar/18-12-2014-01-26-5-Extended-Vehicle---a-proposal-for-sharing-diagnostics-data-in-the-future-Scheiblich-ve-Raith-Daimler-27-11-2014.pdf
 |-
 |3
 |Dozing driving
