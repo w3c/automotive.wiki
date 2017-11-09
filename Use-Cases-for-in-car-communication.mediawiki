@@ -21,7 +21,7 @@ Hyyat
 |-
 |3
 |Dozing driving
-|1.The glasses called JINS MEME will detect drowsiness. JINS MEME is connected to the car with bluetooth. The navigation application which received the drowsiness information sets the nearby parking lot as the destination, lowers the setting temperature of the air conditioner, and plays intense music,Trying to lower drowsiness by saying a gag.
+|1.The glasses called JINS MEME will detect drowsiness. JINS MEME is connected to the car with bluetooth. The navigation application which received the drowsiness information sets the nearby parking lot as the destination, lowers the setting temperature of the air conditioner, and plays intense music,Trying to lower drowsiness by saying a gag and quiz. https://rp.kddi-research.jp/hackathon/2017/result
 |-
 |4
 |Shopping without getting off the car
@@ -64,6 +64,10 @@ https://rp.kddi-research.jp/hackathon/2017/result
 |13
 |Safe driving game for driver
 |1.People playing smartphone games while driving are becoming a social problem.
-This game is a game that you can get rare Pokemon as you drive safely. (Consider whether it is safe driving with sudden acceleration, sudden departure, limit speed, temporary stop, eco drive etc.)
+This game is a game that you can get rare Pokemon as you drive safely. (Consider whether it is safe driving with sudden acceleration, sudden departure, limit speed, temporary stop, eco drive etc.)You can not capture Pokemon unless you stop at the parking lot.
 https://rp.kddi-research.jp/hackathon/2017/result
+|-
+|14
+|Media Tuner/ Internet Radio/ ADs
+|1.When listening to Internet radio it became a CM. In this car, the CM corresponding to the position of the car flows. It seems to hold a bargain at a location nearby. Talking to the navigation system "Take me there," the destination was set.
 |}
