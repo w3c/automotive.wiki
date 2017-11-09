@@ -1,7 +1,7 @@
 This is a list of use cases which will be used to find requirements for a protocol for in car communication as well as requirements to describe services which will be offered via that protocol.
 
 
-Hyyat Kakiuchi
+Hyyat 
 
 {|
 |No.
@@ -51,4 +51,8 @@ You can receive information provision fee by communicating parking information t
 |10
 |  Over-The-Air Firmware Update (FOTA) for Automotive ECUs
 |1.Some firmware updates take time. Some firmware can not be updated while driving. Other firmware can update even while driving. Using geolocation and schedule data, FOTA is executed at an appropriate timing and place.
+|-
+|11
+|  Remove Personal Settings and APP
+|1.You rented a car. You can use the electronic key to unlock the car. The car knew that you opened the key. The setting of the air conditioner, Bluetooth pairing with the iPhone, music in the car, design of the speedometer, angle of the mirror, angle of the seat, seat height is automatically set to your preferred value. "Motion sickness prevention application" using the value of handle  and gyroscope are installed as usual as well. When returning a rental car, all settings will be returned to the defaults and the app will also be deleted. Personal information is not remain in the car.
 |}
