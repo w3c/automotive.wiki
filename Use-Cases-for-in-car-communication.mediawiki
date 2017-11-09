@@ -21,7 +21,7 @@ Hyyat
 |-
 |3
 |Dozing driving
-|1.The glasses called JINS MEME will detect drowsiness. JINS MEME is connected to the car with bluetooth. The navigation application which received the drowsiness information sets the nearby parking lot as the destination, lowers the setting temperature of the air conditioner, and plays intense music.
+|1.The glasses called JINS MEME will detect drowsiness. JINS MEME is connected to the car with bluetooth. The navigation application which received the drowsiness information sets the nearby parking lot as the destination, lowers the setting temperature of the air conditioner, and plays intense music,Trying to lower drowsiness by saying a gag.
 |-
 |4
 |Shopping without getting off the car
@@ -41,7 +41,7 @@ You can receive information provision fee by communicating parking information t
 |1.Get huge data of LIDAR (Light Detection and Ranging) and GPS information. Generate a map with advanced calculation processing, and send the map data to the server. 2. Since complicated processing is necessary, we might be use  a web assemblies rather than JS.
 |-
 |8
-|nonsmoking car
+|Nonsmoking car
 |1.Rent-a-car shop owner bought remodeled parts at the aftermarket and attached new features to the car. Modified parts are sensors to detect the smell of cigarettes. You can tell whether you smoked a cigarette with a nonsmoking car. Manufacturer's original data items are used for manufacturer-specific applications. 2.The user agrees on the navigation screen that the user does not smoke. The user smokes a cigarette. The camera works and takes evidence photos. The user automatically pays fine and security deposit.
 |-
 |9
@@ -55,4 +55,15 @@ You can receive information provision fee by communicating parking information t
 |11
 |  Remove Personal Settings and APP
 |1.You rented a car. You can use the electronic key to unlock the car. The car knew that you opened the key. The setting of the air conditioner, Bluetooth pairing with the iPhone, music in the car, design of the speedometer, angle of the mirror, angle of the seat, seat height is automatically set to your preferred value. "Motion sickness prevention application" using the value of handle  and gyroscope are installed as usual as well. When returning a rental car, all settings will be returned to the defaults and the app will also be deleted. Personal information is not remain in the car.
+|-
+|12
+|Driving game for children at passenger's seat 
+|1.A smartphone is given to the child in the passenger seat instead of the steering wheel, and if the degree of coincidence between the actual parent's driving and the steering is high, a score can be obtained.
+https://rp.kddi-research.jp/hackathon/2017/result
+|-
+|13
+|Safe driving game for driver
+|1.People playing smartphone games while driving are becoming a social problem.
+This game is a game that you can get rare Pokemon as you drive safely. (Consider whether it is safe driving with sudden acceleration, sudden departure, limit speed, temporary stop, eco drive etc.)
+https://rp.kddi-research.jp/hackathon/2017/result
 |}
