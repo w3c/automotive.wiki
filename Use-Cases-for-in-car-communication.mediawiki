@@ -1,7 +1,7 @@
 This is a list of use cases which will be used to find requirements for a protocol for in car communication as well as requirements to describe services which will be offered via that protocol.
 
 
-Hyyat 
+HyyatKakiuchi  & Urata
 
 {|
 |No.
@@ -61,12 +61,38 @@ You can receive information provision fee by communicating parking information t
 https://rp.kddi-research.jp/hackathon/2017/result
 |-
 |13
-|Safe driving game for driver
+|Safe driving game for driver "Safe-mon Go"
 |1.People playing smartphone games while driving are becoming a social problem.
-This game is a game that you can get rare Pokemon as you drive safely. (Consider whether it is safe driving with sudden acceleration, sudden departure, limit speed, temporary stop, eco drive etc.)You can not capture Pokemon unless you stop at the parking lot.
+This game is a game that you can get rare Pokemon as you drive safely. (Consider whether it is safe driving with sudden acceleration, sudden departure, limit speed, temporary stop, eco drive etc.)You can not capture Pokemon unless you stop at the parking lot.Even when the team player drives safely, you can earn points and encourage everyone to do safe driving and eco driving more.
 https://rp.kddi-research.jp/hackathon/2017/result
 |-
 |14
 |Media Tuner/ Internet Radio/ ADs
 |1.When listening to Internet radio it became a CM. In this car, the CM corresponding to the position of the car flows. It seems to hold a bargain at a location nearby. Talking to the navigation system "Take me there," the destination was set.
+|-
+|15
+|Exciting driving experience
+|"Exciting score" is calculated from values such as "acceleration, speed, steering angle, heart rate, sound inside the car". The place where the score was high is defined as "exciting point". Map points with pictures taken with the drive recorder. Other users can create an "exciting route" from the shared exciting point and experience it.
+https://rp.kddi-research.jp/hackathon/2017/result
+|-
+|16
+|Accessibility "Are you performing gentle driving?"
+|Please imagine a well-equipped vehicle to ride wheelchair.
+This is a service to monitor whether it is a gentle driving to prevent danger such as injury or falling in the car. Due to the vibration of driving, the tea cup placed in the remote control center are vibrated. Evaluate whether it is gentle driving, depending on how much tea you spilled. The value of vibration uses acceleration, handle operation, accelerator brake operation. Information such as knowledge of where everyone spills water is stored in the data center.
+|-
+|17
+|Title
+|
+|-
+|18
+|Title
+|
+|-
+|19
+|Title
+|
+|-
+|20
+|Title
+|
 |}
