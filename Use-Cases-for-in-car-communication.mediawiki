@@ -10,7 +10,7 @@ HyyatKakiuchi  & Urata
 |-
 |1
 |Usage Base Insureance
-|1.As current premiums are calculated in real time, a screen showing how the value of current premium price rises each time you drive dangerously.Fines may also be automatically paid.
+|1.As current premiums are calculated in real time, a screen showing how the value of current premium price rises each time you drive dangerously.
 2.It may be that someone who is not the owner of the car is driving. It may be a lie that someone in the front passenger's seat was driving.
 |-
 |2
