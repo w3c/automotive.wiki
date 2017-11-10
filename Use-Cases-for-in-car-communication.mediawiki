@@ -93,8 +93,8 @@ https://rp.kddi-research.jp/hackathon/2017/result
 |A car sharing car is parked at the roadside. The liquid crystal in the window is indicated as being empty. Keeping the driver's license with built-in NFC over the car opens the key of the car. The price and terms of use are written on the screen of Navi, and when you press the agreement it will start using.
 |-
 |19
-|Title
-|
+|PrivacyControl
+|This is the APP for control Privacy of collecting Vehicle data.The Smoking Detector App secretly tracks your location and may be sending it to an advertising agency. You should be able to display what applications use what information and what.
 |-
 |20
 |Title
