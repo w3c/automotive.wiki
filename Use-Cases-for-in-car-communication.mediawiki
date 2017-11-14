@@ -99,6 +99,6 @@ https://rp.kddi-research.jp/hackathon/2017/result
 |This is the APP for control Privacy of collecting Vehicle data.The Smoking Detector App secretly tracks your location and may be sending it to an advertising agency. You should be able to display what applications use what information and what.
 |-
 |20
-|Title
-|
+|Other Use-cases discussing at other Standards bodies.  
+|oneM2M:TR-0026 "Vehicular Domain Enablement" http://www.onem2m.org/component/rsfiles/files?folder=Draft_TR)
 |}
