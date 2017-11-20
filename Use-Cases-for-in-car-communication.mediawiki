@@ -19,8 +19,7 @@ Hyatt Kakiuchi  & Urata
 |Reservation of auto-repair garage
 |1.The on-board diagnostic system finds a breakdown and informs the user. Based on the information of the user's online calendar, the date of reservation for repair is displayed on App. The information is sent to the server together with the reservation, and a reservation fee is also paid.
 2. VIAS / RSI server may be in the Cloud because of ISO standerds. Since our VIAS API is an API using WebSocket, it seems that there is no major impact whether Server is local host or on the web. If the host is on the web, th known problems on the local host are not occuer and also we can automatically meet the ISO standards.
-
- Please Refer : ISO20077Extended Vehicle Methodology,ISO20078 Extended Vehicle Web Service ISO20080 Remote Diagnosis.  http://taysad.org.tr/uploads/dosyalar/18-12-2014-01-26-5-Extended-Vehicle---a-proposal-for-sharing-diagnostics-data-in-the-future-Scheiblich-ve-Raith-Daimler-27-11-2014.pdf
+Please Refer ISO20077Extended Vehicle Methodology,ISO20078 Extended Vehicle Web Service ISO20080 Remote Diagnosis.  http://taysad.org.tr/uploads/dosyalar/18-12-2014-01-26-5-Extended-Vehicle---a-proposal-for-sharing-diagnostics-data-in-the-future-Scheiblich-ve-Raith-Daimler-27-11-2014.pdf
 |Part of the vehicle information servers should be allowed to be in the cloud
 |-
 |3
