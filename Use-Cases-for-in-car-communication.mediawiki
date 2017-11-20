@@ -92,33 +92,39 @@ https://rp.kddi-research.jp/hackathon/2017/result
 |Exciting driving experience
 |"Exciting score" is calculated from values such as "acceleration, speed, steering angle, heart rate, sound inside the car". The place where the score was high is defined as "exciting point". Map points with pictures taken with the drive recorder. Other users can create an "exciting route" from the shared exciting point and experience it.
 https://rp.kddi-research.jp/hackathon/2017/result
+|Certain application specific data items "Exciting score" should be settable. You will also need an ID that identifies which application defined data.
 |-
 |16
 |Accessibility "Are you performing gentle driving?"
 |Please imagine a well-equipped vehicle to ride wheelchair.
 This is a service to monitor whether it is a gentle driving to prevent danger such as injury or falling in the car. Due to the vibration of driving, the tea cup placed in the remote control center are vibrated. Evaluate whether it is gentle driving, depending on how much tea you spilled. The value of vibration uses acceleration, handle operation, accelerator brake operation. Information  of where everyone spills water  is stored in the data center.
 https://rp.kddi-research.jp/hackathon/2017/result
+|When an application collects as anonymous statistical information, the vehicle ID needs to be masked.
 |-
 |17
 |Incident prevention
 |A service aimed at preventing accidents of elderly people whose cognitive ability has declined. In the scene that should be recognized as being on the verge of accident, if the person himself / herself does not notice, it needs to be clearly noticed clearly.
-
 The baby displayed on the screen is scared/cried by the difference between the "degree of  feeling of danger by the driver" and the "ideal attention degree".  "ideal attention degree" is analyzed by the relationship between driving data (speed, acceleration, handle angle etc) and heart rate by machine learning.
 https://rp.kddi-research.jp/hackathon/2017/result
+|Heart rate may be obtained from the list watch.It is necessary to have a mechanism for discovering servers installed in the wrist watch via the Wi - Fi spot in the vehicle.
 |-
 |18
 |Carsharing
 |A car sharing car is parked at the roadside. The liquid crystal in the window is indicated as being empty. Keeping the driver's license with built-in NFC over the car opens the key of the car. The price and terms of use are written on the screen of Navi, and when you press the agreement it will start using.
+|It is necessary to have a mechanism whereby information on driver's license is not abused by other applications.
 |-
 |19
 |PrivacyControl
 |This is the APP for control Privacy of collecting Vehicle data.The Smoking Detector App secretly tracks your location and may be sending it to an advertising agency. You should be able to display what applications use what information and what.
+|It is necessary to be able to list the permission settings.
 |-
 |20
 |Other Use-cases discussing at other Standards bodies.  
 |oneM2M:TR-0026 "Vehicular Domain Enablement" http://www.onem2m.org/component/rsfiles/files?folder=Draft_TR)
+|stub
 |-
 |21
 |eCall
-|A famous Japanese voice actor died arterial dissection while driving on a highway.
+|A famous Japanese voice actor died arterial dissection while driving on a highway.Biological information should be attached at eCall.
+|You need an API that can be forcibly acquired from an external server in case of emergency.
 |}
