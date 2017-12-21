@@ -20,7 +20,7 @@ Hyatt Kakiuchi  & Urata
 |1.The on-board diagnostic system finds a breakdown and informs the user. Based on the information of the user's online calendar, the date of reservation for repair is displayed on App. The information is sent to the server together with the reservation, and a reservation fee is also paid.
 2. VISS / RSI server may be in the Cloud because of ISO standerds. Since our those API is an API using WebSocket, it seems that there is no major impact whether Server is local host or on the web. If the host is on the web, th known problems on the local host are not occuer and also we can automatically meet the ISO standards.
 Please Refer ISO20077Extended Vehicle Methodology,ISO20078 Extended Vehicle Web Service ISO20080 Remote Diagnosis.  http://taysad.org.tr/uploads/dosyalar/18-12-2014-01-26-5-Extended-Vehicle---a-proposal-for-sharing-diagnostics-data-in-the-future-Scheiblich-ve-Raith-Daimler-27-11-2014.pdf
-|Part of the vehicle information servers should be allowed to be in the cloud.
+|Part of the vehicle information servers should be allowed to be in the cloud.(Multiple(Local & WWW) server support)
 |-
 |3
 |Dozing driving
@@ -34,7 +34,7 @@ Data translation work may occur.
 |The "Set Trunk Open" command needs to be set by a third party from outside the car. However, only clerks with specific permissions should be executable.
 |-
 |5
-|Pocket money income by collecting parking information
+|Collecting parking information
 |1.You are trying to park in a mechanical parking lot. You arrived at the parking lot but could not park for the following reasons. 1. It was closed 2. Height restriction 3. The price is outrageous.
 You can receive information provision fee by communicating parking information to other cars. Therefore, the information providing application acquires information that "I give up parking" and "a picture of a sign of the use condition of the parking lot". The acquired information is displayed on the screen, and when the user selects permission to offer information, information is sent to the server.
 |Some information should not be obtained automatically. User's consent may be necessary when executing the "get" command.
@@ -47,7 +47,7 @@ You can receive information provision fee by communicating parking information t
 |7
 |Automatic map generation
 |1.Get huge data of LIDAR (Light Detection and Ranging) and GPS information. Generate a map with advanced calculation processing, and send the map data to the server. 
-|It may be necessary to have a mechanism to get / set data efficiently when the data  is huge
+|It may be necessary to have a mechanism to get / set data efficiently when the data  is huge.
 |-
 |8
 |Nonsmoking car
@@ -88,39 +88,39 @@ https://rp.kddi-research.jp/hackathon/2017/result
 |It is necessary to link voice recognition speaker (carrying-in device) and vehicle information server.
 |-
 |15
-|Exciting driving experience
+|Exciting driving experienceAPP
 |"Exciting score" is calculated from values such as "acceleration, speed, steering angle, heart rate, sound inside the car". The place where the score was high is defined as "exciting point". Map points with pictures taken with the drive recorder. Other users can create an "exciting route" from the shared exciting point and experience it.
 https://rp.kddi-research.jp/hackathon/2017/result
 |Certain application specific data items "Exciting score" should be settable. You will also need an ID that identifies which application defined data.
 |-
 |16
-|Accessibility "Are you performing gentle driving?"
+|Accessibility "Are you performing gentle driving?"APP
 |Please imagine a well-equipped vehicle to ride wheelchair.
 This is a service to monitor whether it is a gentle driving to prevent danger such as injury or falling in the car. Due to the vibration of driving, the tea cup placed in the remote control center are vibrated. Evaluate whether it is gentle driving, depending on how much tea you spilled. The value of vibration uses acceleration, handle operation, accelerator brake operation. Information  of where everyone spills water  is stored in the data center.
 https://rp.kddi-research.jp/hackathon/2017/result
 |When an application collects as anonymous statistical information, the vehicle ID needs to be masked.
 |-
 |17
-|Incident prevention
+|Incident prevention APP
 |A service aimed at preventing accidents of elderly people whose cognitive ability has declined. In the scene that should be recognized as being on the verge of accident, if the person himself / herself does not notice, it needs to be clearly noticed clearly.
 The baby displayed on the screen is scared/cried by the difference between the "degree of  feeling of danger by the driver" and the "ideal attention degree".  "ideal attention degree" is analyzed by the relationship between driving data (speed, acceleration, handle angle etc) and heart rate by machine learning.
 https://rp.kddi-research.jp/hackathon/2017/result
 |Heart rate may be obtained from the list watch.It is necessary to have a mechanism for discovering servers installed in the wrist watch via the Wi - Fi spot in the vehicle.
 |-
 |18
-|Carsharing
+|Carsharing APP
 |A car sharing car is parked at the roadside. The liquid crystal in the window is indicated as being empty. Keeping the driver's license with built-in NFC over the car opens the key of the car. The price and terms of use are written on the screen of Navi, and when you press the agreement it will start using.
 |It is necessary to have a mechanism whereby information on driver's license is not abused by other applications.
 |-
 |19
-|PrivacyControl
+|PrivacyControl APP
 |This is the APP for control Privacy of collecting Vehicle data.The Smoking Detector App secretly tracks your location and may be sending it to an advertising agency. You should be able to display what applications use what information and what.
 |It is necessary to be able to list the permission settings.
 |-
 |20
 |Other Use-cases discussing at other Standards bodies.  
 |oneM2M:TR-0026 "Vehicular Domain Enablement" http://www.onem2m.org/component/rsfiles/files?folder=Draft_TR)
-|stub
+|refer the document
 |-
 |21
 |eCall
