@@ -18,20 +18,19 @@ Hyatt Kakiuchi  & Urata
 |2
 |Reservation of auto-repair garage
 |1.The on-board diagnostic system finds a breakdown and informs the user. Based on the information of the user's online calendar, the date of reservation for repair is displayed on App. The information is sent to the server together with the reservation, and a reservation fee is also paid.
-2. VISS / RSI server may be in the Cloud because of ISO standerds. Since our those API is an API using WebSocket, it seems that there is no major impact whether Server is local host or on the web. If the host is on the web, th known problems on the local host are not occuer and also we can automatically meet the ISO standards.
-Please Refer ISO20077Extended Vehicle Methodology,ISO20078 Extended Vehicle Web Service ISO20080 Remote Diagnosis.  http://taysad.org.tr/uploads/dosyalar/18-12-2014-01-26-5-Extended-Vehicle---a-proposal-for-sharing-diagnostics-data-in-the-future-Scheiblich-ve-Raith-Daimler-27-11-2014.pdf
+2. VISS / RSI server may be in the Cloud because of ISO standerds. Please Refer ISO20077Extended Vehicle Methodology,ISO20078 Extended Vehicle Web Service ISO20080 Remote Diagnosis.  http://taysad.org.tr/uploads/dosyalar/18-12-2014-01-26-5-Extended-Vehicle---a-proposal-for-sharing-diagnostics-data-in-the-future-Scheiblich-ve-Raith-Daimler-27-11-2014.pdf
 |Part of the vehicle information servers should be allowed to be in the cloud.(Multiple(Local & WWW) server support)
 |-
 |3
 |Dozing driving
 |1.The glasses called JINS MEME will detect drowsiness. JINS MEME is connected to the car with bluetooth. The navigation application which received the drowsiness information sets the nearby parking lot as the destination, lowers the setting temperature of the air conditioner, and plays intense music,Trying to lower drowsiness by saying a gag and quiz. https://rp.kddi-research.jp/hackathon/2017/result
 |You need to be able to mash up vehicle information with 3rd Party's IoT equipment like JINS MEME.
-Data translation work may occur.
+Data translation work may occur. (There is a need to support communication with server on bring-in device)
 |-
 |4
 |Shopping without getting off the car
 |1.A family call came and I was asked to buy a dozen of diapers. The application recognizes the voice and the candidate store name and the price of the diaper are displayed in the car navigation. When you select a destination, the car navigation system starts to guide you to the shop, and at the same time, the diaper is ordered. When you arrive at the shop, the trunk opens automatically. The clerk places the diaper in the trunk.
-|The "Set Trunk Open" command needs to be set by a third party from outside the car. However, only clerks with specific permissions should be executable.
+|The "Set Trunk Open" command needs to be set by a third party from outside the car. However, only clerks with specific permissions should be executable.(In order to improve security, it is necessary to grant different authorities for general-purpose applications and car manufacturers.)
 |-
 |5
 |Collecting parking information
@@ -47,27 +46,27 @@ You can receive information provision fee by communicating parking information t
 |7
 |Automatic map generation
 |1.Get huge data of LIDAR (Light Detection and Ranging) and GPS information. Generate a map with advanced calculation processing, and send the map data to the server. 
-|It may be necessary to have a mechanism to get / set data efficiently when the data  is huge.
+|It may be necessary to have a mechanism to get / set data efficiently when the data  is huge.(In the future it is preferable to be able to handle huge data other than JSON data.)
 |-
 |8
 |Nonsmoking car
 |1.Rent-a-car shop owner bought remodeled parts at the aftermarket and attached new features to the car. Modified parts are sensors to detect the smell of cigarettes. You can tell whether you smoked a cigarette with a nonsmoking car. Manufacturer's original data items are used for manufacturer-specific applications. 2.The user agrees on the navigation screen that the user does not smoke. The user smokes a cigarette. The camera works and takes evidence photos. The user automatically pays fine and security deposit.
-|It is necessary to have a mechanism that makes it easy to add it to the database tree when adding devices of aftermarket.
+|It is necessary to have a mechanism that makes it easy to add it to the database tree when adding devices of aftermarket.(It is preferable that the topology can be flexibly changed.)
 |-
 |9
 |Purchasing music at Uber.
 |1.You like rock music. When you ride Uber, rock songs that have never heard have come up. You like the song and will buy it on the spot. When you arrive in your room, you listen to that song on home audio.
-|There is a possibility of using a rear seat monitor when doing dashboard shopping. You should support 2nd/3rd screen.
+|There is a possibility of using a rear seat monitor when doing dashboard shopping. You should support 2nd or 3rd screen.(Cooperation with 2nd screen WG is necessary)
 |-
 |10
 |  Over-The-Air Firmware Update (FOTA) for Automotive ECUs
 |1.Some firmware updates take time. Some firmware can not be updated while driving. Other firmware can update even while driving. Using geolocation and schedule data, FOTA is executed at an appropriate timing and place.
-|A "FOTA program" that is not a WEB application may use vehicle information. The native application should be able to use the API.
+|A "FOTA program" that is not a WEB application may use vehicle information. The native application should be able to use the API.(Users of API should not be limited only to applications on the browser.)
 |-
 |11
 |  Remove Personal Settings and APP
 |1.You rented a car. You can use the electronic key to unlock the car. The car knew that you opened the key. The setting of the air conditioner, Bluetooth pairing with the iPhone, music in the car, design of the speedometer, angle of the mirror, angle of the seat, seat height is automatically set to your preferred value. "Motion sickness prevention application" using the value of handle  and gyroscope are installed as usual as well. When returning a rental car, all settings will be returned to the defaults and the app will also be deleted. Personal information is not remain in the car.
-|A command to delete all at once is required.
+|A command to delete all at once is required.(Like an asterisk, we should have the option to run in bulk.)
 |-
 |12
 |Driving game for children at passenger's seat 
@@ -80,7 +79,7 @@ https://rp.kddi-research.jp/hackathon/2017/result
 |1.People playing smartphone games while driving are becoming a social problem.
 This game is a game that you can get rare Pokemon as you drive safely. (Consider whether it is safe driving with sudden acceleration, sudden departure, limit speed, temporary stop, eco drive etc.)You can not capture Pokemon unless you stop at the parking lot.Even when the team player drives safely, you can earn points and encourage everyone to do safe driving and eco driving more.
 https://rp.kddi-research.jp/hackathon/2017/result
-|For safety, items that can not be used during driving should be specified.
+|For safety, items that can not be used during driving should be specified. ()
 |-
 |14
 |Media Tuner/ Internet Radio/ ADs
