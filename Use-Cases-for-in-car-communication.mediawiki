@@ -26,6 +26,7 @@ Hyatt Kakiuchi  & Urata
 |1.The glasses called JINS MEME will detect drowsiness. JINS MEME is connected to the car with bluetooth. The navigation application which received the drowsiness information sets the nearby parking lot as the destination, lowers the setting temperature of the air conditioner, and plays intense music,Trying to lower drowsiness by saying a gag and quiz. https://rp.kddi-research.jp/hackathon/2017/result
 |You need to be able to mash up vehicle information with 3rd Party's IoT equipment like JINS MEME.
 Data translation work may occur. (There is a need to support communication with server on bring-in device)
+The carrying-in device must not be a security hole. It will be necessary to have a mechanism for secure collaboration with in-vehicle servers.
 |-
 |4
 |Shopping without getting off the car
