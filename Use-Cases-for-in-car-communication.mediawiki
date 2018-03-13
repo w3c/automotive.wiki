@@ -18,8 +18,8 @@ Hyatt Kakiuchi  & Urata
 |2
 |Reservation of auto-repair garage
 |1.The on-board diagnostic system finds a breakdown and informs the user. Based on the information of the user's online calendar, the date of reservation for repair is displayed on App. The information is sent to the server together with the reservation, and a reservation fee is also paid.
-2. VISS / RSI server may be in the Cloud because of ISO standerds. Please Refer ISO20077Extended Vehicle Methodology,ISO20078 Extended Vehicle Web Service ISO20080 Remote Diagnosis.  http://taysad.org.tr/uploads/dosyalar/18-12-2014-01-26-5-Extended-Vehicle---a-proposal-for-sharing-diagnostics-data-in-the-future-Scheiblich-ve-Raith-Daimler-27-11-2014.pdf
-|Part of the vehicle information servers should be allowed to be in the cloud.(Multiple(Local & WWW) server support)
+2. VISS / RSI server might be extended to  Cloud server  because of ISO standerds. Please Refer ISO20077Extended Vehicle Methodology,ISO20078 Extended Vehicle Web Service ISO20080 Remote Diagnosis.  http://taysad.org.tr/uploads/dosyalar/18-12-2014-01-26-5-Extended-Vehicle---a-proposal-for-sharing-diagnostics-data-in-the-future-Scheiblich-ve-Raith-Daimler-27-11-2014.pdf
+|Part of the vehicle information servers should be allowed to be in the cloud.(Multiple(Local & WWW) server support. It might me a Relay function from vehicle server to OEM server.)
 |-
 |3
 |Dozing driving
@@ -46,7 +46,7 @@ You can receive information provision fee by communicating parking information t
 |7
 |Automatic map generation
 |1.Get huge data of LIDAR (Light Detection and Ranging) and GPS information. Generate a map with advanced calculation processing, and send the map data to the server. 
-|It may be necessary to have a mechanism to get / set data efficiently when the data  is huge.(In the future it is preferable to be able to handle huge data other than JSON data.)
+|It may be necessary to have a mechanism to get / set data efficiently when the data  is huge.(In the future it is preferable to be able to handle huge data other than JSON data.)There are languages that can process faster than javascript like web Assembly. We may need to design the API so that it can coexist with  Webassembly.
 |-
 |8
 |Nonsmoking car
