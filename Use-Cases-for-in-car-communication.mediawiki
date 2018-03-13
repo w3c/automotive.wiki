@@ -129,6 +129,8 @@ https://rp.kddi-research.jp/hackathon/2017/result
 |-
 |22
 |AWS IoT
-|You may want to use AWS IoT to realize the service.
-|AWS IoT supports MQTT and HTTP REST. If we use other  protocols,  we need to consider ease of protocol conversion.  https://docs.aws.amazon.com/iot/latest/developerguide/protocols.html
-|}
+|OEM may want to use AWS IoT to realize the service. https://docs.aws.amazon.com/iot/latest/developerguide/protocols.html
+Other cluster services are  also connected through the REST API.
+|AWS IoT supports MQTT and HTTP REST. If we use other  protocols,  we need to consider ease of protocol conversion.  
+|-
+
