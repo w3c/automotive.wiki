@@ -42,7 +42,7 @@ You can receive information provision fee by communicating parking information t
 |6
 |Purchase of electricity
 |1.The battery of the electric car is almost empty. I decided to borrow power to a man living in the house next to the road. The man wants me to pay the electricity bill. However, I do not know the electricity usage per outlet. The car knows the amount of electricity charged. When you push the payment button of car application, money will be paid to the man.
-|Since the charge amount serves as a basis for charging, it is necessary to have a mechanism that users can not rewrite.
+|Since the charge amount serves as a basis for charging, it is necessary to have a mechanism that users can not rewrite. And,It may be necessary to add definitions of charge amount and electricity rate in the definition of VSS. If the RSI application measures the electricity bill and the settlement can be done with WebAPI, those functions become unnecessary on the charger side.
 |-
 |7
 |Automatic map generation
